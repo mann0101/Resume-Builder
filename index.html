@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- PDF LIBRARY -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div id="form-container">
+    <h2>Create Your Resume</h2>
+
+    <form id="resume-form">
+
+        <label>Full Name:</label>
+        <input type="text" name="name" placeholder="Full Name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Email" required>
+
+        <label>Phone Number:</label>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+
+        <label>LinkedIn URL:</label>
+        <input type="url" name="linkedin" placeholder="LinkedIn URL (optional)">
+
+        <label>GitHub URL:</label>
+        <input type="url" name="github" placeholder="GitHub URL (optional)">
+
+        <h3>Education</h3>
+        <table class="form-table">
+            <tr>
+                <th>Examination</th>
+                <th>University/Board</th>
+                <th>Institute</th>
+                <th>Year</th>
+                <th>CPI/%</th>
+            </tr>
+            <tr>
+                <td><input type="text" name="edu_exam[]" placeholder="e.g. B.Tech" required></td>
+                <td><input type="text" name="edu_university[]" placeholder="University" required></td>
+                <td><input type="text" name="edu_institute[]" placeholder="Institute" required></td>
+                <td><input type="text" name="edu_year[]" placeholder="Year" required></td>
+                <td><input type="text" name="edu_cpi[]" placeholder="CPI/%" required></td>
+            </tr>
+            <tr>
+                <td><input type="text" name="edu_exam[]" placeholder="e.g. 12th"></td>
+                <td><input type="text" name="edu_university[]" placeholder="Board"></td>
+                <td><input type="text" name="edu_institute[]" placeholder="School"></td>
+                <td><input type="text" name="edu_year[]" placeholder="Year"></td>
+                <td><input type="text" name="edu_cpi[]" placeholder="Percentage"></td>
+            </tr>
+            <tr>
+                <td><input type="text" name="edu_exam[]" placeholder="e.g. 10th"></td>
+                <td><input type="text" name="edu_university[]" placeholder="Board"></td>
+                <td><input type="text" name="edu_institute[]" placeholder="School"></td>
+                <td><input type="text" name="edu_year[]" placeholder="Year"></td>
+                <td><input type="text" name="edu_cpi[]" placeholder="Percentage"></td>
+            </tr>
+        </table>
+
+        <label>Projects:</label>
+        <textarea name="projects" placeholder="Projects (one per line)" required></textarea>
+
+        <label>Technical Skills:</label>
+        <textarea name="technical_skills" placeholder="Technical Skills (comma separated)" required></textarea>
+
+        <label>Soft Skills:</label>
+        <textarea name="soft_skills" placeholder="Soft Skills (comma separated)" required></textarea>
+
+        <label>Experience:</label>
+        <textarea name="experience" placeholder="Experience"></textarea>
+
+        <label>Achievements:</label>
+        <textarea name="achievements" placeholder="Achievements (one per line)"></textarea>
+
+        <label>Interests:</label>
+        <textarea name="interests" placeholder="Interests (one per line)"></textarea>
+
+        <label>Hobbies:</label>
+        <textarea name="hobbies" placeholder="Hobbies (comma separated)"></textarea>
+
+        <button type="submit">Generate Resume</button>
+
+    </form>
+</div>
+
+<div id="resume-container">
+    <div class="action-buttons">
+        <button onclick="editResume()">Edit Form</button>
+        <button onclick="downloadPDF()">Download PDF</button>
+    </div>
+
+    <div id="resume">
+        <h1 id="res-name"></h1>
+        <div class="contact" id="res-contact"></div>
+
+        <div class="section" id="res-edu-sec">
+            <h2>Education</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Examination</th>
+                        <th>University/Board</th>
+                        <th>Institute</th>
+                        <th>Year</th>
+                        <th>CPI/%</th>
+                    </tr>
+                </thead>
+                <tbody id="res-edu-body"></tbody>
+            </table>
+        </div>
+
+        <div class="section" id="res-proj-sec">
+            <h2>Projects</h2>
+            <ul id="res-projects"></ul>
+        </div>
+
+        <div class="section" id="res-tech-sec">
+            <h2>Technical Skills</h2>
+            <ul id="res-tech"></ul>
+        </div>
+
+        <div class="section" id="res-soft-sec">
+            <h2>Soft Skills</h2>
+            <ul id="res-soft"></ul>
+        </div>
+
+        <div class="section" id="res-exp-sec">
+            <h2>Experience</h2>
+            <p id="res-experience"></p>
+        </div>
+
+        <div class="section" id="res-ach-sec">
+            <h2>Achievements</h2>
+            <ul id="res-achievements"></ul>
+        </div>
+
+        <div class="section" id="res-int-sec">
+            <h2>Area of Interest</h2>
+            <ul id="res-interests"></ul>
+        </div>
+
+        <div class="section" id="res-hobbies-sec">
+            <h2>Hobbies</h2>
+            <ul id="res-hobbies"></ul>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

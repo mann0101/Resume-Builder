@@ -1,0 +1,106 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    width: 600px;
+    margin: 30px auto;
+    border-radius: 10px;
+    text-align: left; /* Make form inputs align nicely */
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: -5px;
+    margin-left: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-table {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.form-table input {
+    width: 90%;
+    margin: 2px;
+    padding: 5px;
+}
+
+input, textarea {
+    width: 90%;
+    margin: 10px;
+    padding: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Resume Styles */
+#resume-container {
+    display: none;
+}
+
+#resume {
+    width: 800px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+#resume h1 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+#resume .contact {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#resume .contact a {
+    text-decoration: none;
+    color: #0077b5;
+}
+
+#resume .section {
+    margin-top: 20px;
+}
+
+#resume table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#resume table, #resume th, #resume td {
+    border: 1px solid black;
+}
+
+#resume th, #resume td {
+    padding: 8px;
+    text-align: center;
+}
+
+#resume ul {
+    margin-left: 20px;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px;
+}
